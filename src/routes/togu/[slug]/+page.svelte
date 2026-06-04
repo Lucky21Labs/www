@@ -10,9 +10,11 @@
 	import ProductCard from '$lib/components/ProductCard.svelte';
 
 	let slug = $derived($page.params.slug);
-	let app = $derived(getAppBySlug(slug));
-	let otherApps = $derived(getOtherApps(slug, 3));
+
+	let app = $derived(slug ? getAppBySlug(slug) : null);
+	let otherApps = $derived(slug ? getOtherApps(slug, 3) : []);
 	let half = $derived(app ? Math.ceil(app.feats.length / 2) : 0);
+	
 </script>
 
 <svelte:head>
