@@ -23,9 +23,9 @@ const config = {
 				'/togu/canvas',
 				'/togu/face-edit',
 				'/sorina',
-				'/privacy',
-				'/privacy/sorina',
-				'/terms',
+				'/legal/privacy',
+				'/legal/privacy/sorina',
+				'/legal/terms',
 				'/contact'
 			]
 		}

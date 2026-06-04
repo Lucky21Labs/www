@@ -8,7 +8,7 @@
 			<img {src} {alt} />
 		{:else}
 			<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--ink-3);font-family:var(--font-mono);font-size:11px;text-align:center;padding:20px">
-				Drop app screenshot
+				COMING SOON
 			</div>
 		{/if}
 	</div>

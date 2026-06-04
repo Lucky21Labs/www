@@ -19,7 +19,10 @@ export interface App {
 	platform: string;
 	tagline: string;
 	cta: AppCTA;
+	imageUrl: string;
 	feats: AppFeature[];
+	appImage?: string;
+	bgColor?: string;
 }
 
 export const apps: App[] = [
@@ -28,10 +31,13 @@ export const apps: App[] = [
 		name: 'Togu Image Resizer',
 		status: 'live',
 		statusLabel: 'Live on the App Store',
+		imageUrl: '/togu-image-resizer.svg',
+		appImage: '/togu-image-resizer-app.png',
 		platform: 'iOS',
+		bgColor: 'var(--brand-dark)',
 		tagline:
 			'Resize, crop, and convert images to exactly the dimensions you need - instantly, and entirely on your device.',
-		cta: { label: 'Download on the App Store', href: '#' },
+		cta: { label: 'Download on the App Store', href: 'https://apps.apple.com/app/id6761208179' },
 		feats: [
 			{ icon: '⤢', heading: 'Pixel-perfect resizing', text: 'Set exact dimensions, percentages, or presets for any platform. No guessing.' },
 			{ icon: '◳', heading: 'Batch in one tap', text: 'Resize a whole album at once. Your originals are never touched.' },
@@ -45,6 +51,9 @@ export const apps: App[] = [
 		status: 'testing',
 		statusLabel: 'In final testing',
 		platform: 'iOS',
+		imageUrl: '/togu-watermarker.svg',
+		appImage: '/togu-watermarker-app.png',
+		bgColor: 'var(--brand-dark)',
 		tagline:
 			'Stamp photos and videos with text or logo watermarks - protect your work without surrendering it to the cloud.',
 		cta: { label: 'Join the TestFlight', href: '#' },
@@ -61,6 +70,8 @@ export const apps: App[] = [
 		status: 'planned',
 		statusLabel: 'In planning',
 		platform: 'iOS',
+		imageUrl: '/togu-canvas.svg',
+		bgColor: 'var(--brand-dark)',
 		tagline:
 			'An artful photo editor powered by on-device AI. Reimagine your images locally - no upload, no subscription, no compromise.',
 		cta: { label: 'Get notified', href: '#' },
@@ -77,6 +88,8 @@ export const apps: App[] = [
 		status: 'planned',
 		statusLabel: 'In planning',
 		platform: 'iOS',
+		imageUrl: '/togu-face-edit.svg',
+		bgColor: 'var(--brand-dark)',
 		tagline:
 			'A respectful face editor built on local AI inference. Subtle, natural adjustments - computed entirely on your device.',
 		cta: { label: 'Get notified', href: '#' },

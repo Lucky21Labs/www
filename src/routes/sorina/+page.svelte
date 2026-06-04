@@ -21,13 +21,19 @@
 			</p>
 			<div class="pill-row" use:reveal><span class="status" data-s="testing">In final testing</span></div>
 			<div class="hero__cta-row" use:reveal>
-				<button class="btn btn-primary" onclick={(e) => e.preventDefault()}>Join the waitlist <span class="arr">→</span></button>
-				<a class="btn btn-ghost" href="/privacy/sorina">How we handle your data</a>
+				<!--<button class="btn btn-primary" onclick={(e) => e.preventDefault()}>Join the waitlist <span class="arr">→</span></button>-->
+				<a class="btn btn-ghost" href="/legal/privacy/sorina/">How we handle your data</a>
 			</div>
 		</div>
 		<div use:reveal style="display:flex; justify-content:center; gap:22px">
-			<PhoneMockup />
-			<div style="margin-top:36px"><PhoneMockup /></div>
+			<PhoneMockup
+				src="/sorina-app.svg" 
+				alt="Sorina | Relationship Journal"/>
+			<div style="margin-top:36px">
+				<PhoneMockup 
+					src="/sorina-app.svg" 
+					alt="Sorina | Relationship Journal"/>
+			</div>
 		</div>
 	</div>
 </div>

@@ -32,13 +32,21 @@
 					<h1 class="display h-lg" use:reveal>{app.name}</h1>
 					<p class="lede" use:reveal>{app.tagline}</p>
 					<div use:reveal>
-						<a class="btn btn-primary" href={app.cta.href}>
-							{app.cta.label} <span class="arr">→</span>
-						</a>
+						{#if app.status === 'live'}
+							<a class="btn btn-primary" href={app.cta.href}>
+								{app.cta.label} <span class="arr">→</span>
+							</a>
+						{:else}
+							<span class="arr">Coming soon</span>	
+						{/if}
 					</div>
 				</div>
 				<div use:reveal style="display:flex; justify-content:center">
-					<PhoneMockup />
+					{#if app.appImage}
+						<PhoneMockup src={app.appImage} alt={`${app.name} app screenshot`} />
+					{:else}
+						<PhoneMockup />
+					{/if}
 				</div>
 			</div>
 		</div>
@@ -72,6 +80,8 @@
 						statusLabel={oa.statusLabel}
 						tagline={oa.tagline.split('.')[0] + '.'}
 						href="/togu/{oa.slug}"
+						imageUrl={oa.imageUrl}
+						background={oa.bgColor}
 					/>
 				{/each}
 			</div>

@@ -14,19 +14,19 @@
 </script>
 
 <svelte:head>
-	<title>{title} — Lucky21Labs</title>
+	<title>{title} - Lucky21Labs</title>
 </svelte:head>
 
 {#if doc}
 	<div class="section section--tight">
 		<div class="wrap">
+			<a class="btn-quiet" href="/legal/privacy/" use:reveal>← Togu Privacy</a>
 			<span class="eyebrow" use:reveal style="margin-top:24px">{productName} - Legal</span>
 			<h1 class="display h-lg" use:reveal style="margin:14px 0 8px">{doc.title}</h1>
 			<p class="muted" use:reveal>Last updated: <strong>{doc.updated}</strong></p>
 
 			<div style="margin-top:24px; display:flex; gap:16px; flex-wrap:wrap">
-				<a class="btn btn-ghost" href={productHref}>← {productName}</a>
-				<a class="btn btn-ghost" href="/terms">Terms of Use</a>
+				<a class="btn btn-ghost" href={productHref}>{productName} →</a>
 			</div>
 
 			<LegalProse {doc} />

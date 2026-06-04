@@ -35,7 +35,7 @@
 			<span class="tag">No subscriptions</span>
 		</div>
 		<div use:reveal style="margin-top:28px">
-			<a class="btn-quiet" href="/privacy">Togu Privacy Policy →</a>
+			<a class="btn-quiet" href="/legal/privacy/">Togu Privacy Policy →</a>
 		</div>
 	</div>
 </div>
@@ -50,7 +50,9 @@
 					status={app.status}
 					statusLabel={app.statusLabel}
 					tagline={app.tagline}
+					imageUrl={app.imageUrl}
 					href="/togu/{app.slug}"
+					background={app.bgColor}
 				/>
 			{/each}
 		</div>

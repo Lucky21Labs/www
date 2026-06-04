@@ -6,7 +6,7 @@
 	import { apps } from '$lib/data/apps';
 
 	const studioValues = [
-		{ number: '01', heading: 'Built with restraint', text: 'Small, focused products that do one thing genuinely well — not bloated platforms.' },
+		{ number: '01', heading: 'Built with restraint', text: 'Small, focused products that do one thing genuinely well - not bloated platforms.' },
 		{ number: '02', heading: 'Crafted, not assembled', text: 'Fast, considered, and finished. The details are the product.' },
 		{ number: '03', heading: 'Honest by default', text: 'No dark patterns. We\'re clear about what an app does, what it costs, and what it touches.' },
 		{ number: '04', heading: 'Whatever\'s needed', text: 'Apps, SaaS, internal tools. When we find a problem worth owning, we go deep.' }
@@ -14,19 +14,19 @@
 </script>
 
 <svelte:head>
-	<title>Lucky21Labs — Small, sharp software.</title>
+	<title>Lucky21Labs - Small, sharp software.</title>
 </svelte:head>
 
 <div class="hero hero--studio">
 	<div class="wrap">
-		<span class="eyebrow" use:reveal>Lucky21Labs — independent software studio</span>
+		<span class="eyebrow" use:reveal>Lucky21Labs - independent software studio</span>
 		<h1 class="display h-xl" use:reveal style="margin:18px 0 26px">
 			We build small,<br />
 			<WordRotator /> software<br />
 			that respects people.
 		</h1>
 		<p class="lede" use:reveal>
-			An independent studio making mobile apps, SaaS, and bespoke tools — built
+			An independent studio making mobile apps, SaaS, and bespoke tools - built
 			with care and a little restraint. Our
 			<strong style="color:var(--ink)">Togu</strong> line takes it further: fully
 			private, on-device, no subscriptions, no nonsense.
@@ -50,7 +50,7 @@
 </div>
 
 <!-- Product showcase -->
-<div class="section bg-2">
+<div class="section bg-2" id="product-showcase">
 	<div class="wrap">
 		<div style="display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:36px; flex-wrap:wrap">
 			<div>
@@ -64,16 +64,20 @@
 				name="The Togu line"
 				status={apps[0].status}
 				statusLabel="iOS · 4 apps · 1 live"
-				tagline="A family of focused, privacy-first iOS tools for refining your media. Sharpen, resize, watermark — on-device, no accounts, no subscriptions."
+				imageUrl="/togu-text-mark.svg"
+				tagline="A family of focused, privacy-first iOS tools for refining your media. Sharpen, resize, watermark - on-device, no accounts, no subscriptions."
 				href="/togu"
+				background="var(--brand-dark)"
 			/>
 			<ProductCard
 				slug="sorina"
 				name="Sorina"
 				status="testing"
 				statusLabel="iOS · Android · In testing"
-				tagline="A gentle relationship app that helps couples actually talk — prompts, check-ins, and shared rituals that bring you closer."
+				tagline="A gentle relationship app that helps couples actually talk - prompts, check-ins, and shared rituals that bring you closer."
 				href="/sorina"
+				imageUrl="/sorina-wordmark.svg"
+				background="var(--sorina-bg)"
 			/>
 		</div>
 	</div>
@@ -87,7 +91,7 @@
 			<h2 class="display h-md" use:reveal>A studio looking for the right problems to go deep on.</h2>
 			<p class="lede" use:reveal>
 				Lucky21Labs builds mobile apps, SaaS, and whatever a good idea needs.
-				Today that's a handful of small, bespoke projects — each one a chance to
+				Today that's a handful of small, bespoke projects - each one a chance to
 				learn what people actually want. When something resonates, we commit to
 				it and make it the best it can be.
 			</p>
@@ -99,8 +103,8 @@
 			<div use:reveal><a class="btn btn-ghost" href="/contact">Get in touch</a></div>
 		</div>
 		<div use:reveal>
-			<div style="width:100%;height:420px;background:var(--bg-2);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--ink-3);font-family:var(--font-mono);font-size:14px">
-				Studio / team image
+			<div style="width:100%;height:420px;background:var(--brand-dark);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--ink-3);font-family:var(--font-mono);font-size:14px">
+				<img src="/logo-light.svg" alt="Lucky21Labs logo" style="width:50%;object-fit:contain" />
 			</div>
 		</div>
 	</div>

@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>{doc.title} — Lucky21Labs</title>
+	<title>{doc.title} - Lucky21Labs</title>
 </svelte:head>
 
 <div class="section section--tight">
@@ -17,8 +17,9 @@
 		<p class="muted" use:reveal>Last updated: <strong>{doc.updated}</strong></p>
 
 		<div style="margin-top:24px; display:flex; gap:16px; flex-wrap:wrap">
-			<a class="btn btn-ghost" href="/togu">← Togu Line</a>
-			<a class="btn btn-ghost" href="/terms">Terms of Use</a>
+			<a class="btn btn-ghost" href="/togu/">Togu line →</a>
+			<a class="btn btn-ghost" href="/legal/privacy/sorina/">Sorina Privacy</a>
+			<a class="btn btn-ghost" href="/legal/terms/">Terms of Use</a>
 		</div>
 
 		<LegalProse {doc} />

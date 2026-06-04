@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260">
+  <defs>
+    
+  </defs>
+  
+  <g transform="translate(15, 30) scale(2.0)">
+    
+    <rect x="8" y="32" width="48" height="40" rx="2" stroke="#4878E8" stroke-width="1.8" fill="none" opacity="0.4"></rect>
+    
+    <rect x="14" y="28" width="48" height="40" rx="2" stroke="#4878E8" stroke-width="2.2" fill="none" opacity="0.7"></rect>
+    
+    <rect x="20" y="24" width="48" height="40" rx="2" stroke="#4878E8" stroke-width="2.8" fill="none"></rect>
+    
+    <path d="M 36 36 L 36 52 L 52 44 Z" fill="#4878E8"></path>
+  </g>
+  
+  <text x="215" y="200" font-family="Manrope, sans-serif" font-size="175" font-weight="800" letter-spacing="-5" fill="#FFFFFF">togu</text>
+</svg>
