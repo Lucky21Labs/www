@@ -31,7 +31,7 @@
 			<div class="card" use:reveal style="padding:32px">
 				<h3 class="display h-sm" style="margin-bottom:10px">App support</h3>
 				<p class="muted" style="font-size:15px; line-height:1.65">
-					For help with Togu apps or Sorina, include the app name and your iOS
+					For help with Togu apps or other products, include the app name and your iOS
 					or Android version so we can get you sorted quickly.
 				</p>
 				<a class="btn-quiet" href="mailto:support@lucky21labs.com" style="display:inline-block; margin-top:18px; color:var(--accent); font-weight:600">support@lucky21labs.com →</a>

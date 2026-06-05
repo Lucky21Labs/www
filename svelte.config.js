@@ -22,9 +22,7 @@ const config = {
 				'/togu/media-watermarker',
 				'/togu/canvas',
 				'/togu/face-edit',
-				'/sorina',
 				'/legal/privacy',
-				'/legal/privacy/sorina',
 				'/legal/terms',
 				'/contact'
 			]

@@ -69,16 +69,7 @@
 				href="/togu"
 				background="var(--brand-dark)"
 			/>
-			<ProductCard
-				slug="sorina"
-				name="Sorina"
-				status="testing"
-				statusLabel="iOS · Android · In testing"
-				tagline="A gentle relationship app that helps couples actually talk - prompts, check-ins, and shared rituals that bring you closer."
-				href="/sorina"
-				imageUrl="/sorina-wordmark.svg"
-				background="var(--sorina-bg)"
-			/>
+			
 		</div>
 	</div>
 </div>

@@ -17,8 +17,7 @@
 		<p class="muted" use:reveal>Last updated: <strong>{doc.updated}</strong></p>
 
 		<div style="margin-top:24px; display:flex; gap:16px; flex-wrap:wrap">
-			<a class="btn btn-ghost" href="/togu/">Togu line →</a>
-			<a class="btn btn-ghost" href="/legal/privacy/sorina/">Sorina Privacy</a>
+			<a class="btn btn-ghost" href="/togu/">&larr; Togu line</a>
 			<a class="btn btn-ghost" href="/legal/terms/">Terms of Use</a>
 		</div>
 

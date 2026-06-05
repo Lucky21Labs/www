@@ -28,7 +28,7 @@ export const privacyPolicy: LegalDoc = {
 		{
 			id: 'overview',
 			heading: 'Overview',
-			body: '<p>Lucky21Labs, LLC ("we," "us," or "our") builds small, focused software. This Privacy Policy explains how our apps handle your information. Each product has its own policy tailored to how it works - the links below will take you there.</p><ul><li><a href="/legal/privacy">Togu line - Privacy Policy</a></li><li><a href="/legal/privacy/sorina">Sorina - Privacy Policy</a></li></ul><p>If you use one of our apps, the product-specific policy applies. This page provides a high-level overview and governs where no product-specific policy exists.</p>'
+			body: '<p>Lucky21Labs, LLC ("we," "us," or "our") builds small, focused software. This Privacy Policy explains how our apps handle your information. Each product has its own policy tailored to how it works - the links below will take you there.</p><ul><li><a href="/legal/privacy">Togu line - Privacy Policy</a></li></ul><p>If you use one of our apps, the product-specific policy applies. This page provides a high-level overview and governs where no product-specific policy exists.</p>'
 		},
 		{
 			id: 'principle',
@@ -169,74 +169,10 @@ export const toguPrivacyPolicy: LegalDoc = {
 	]
 };
 
-export const sorinaPrivacyPolicy: LegalDoc = {
-	kind: 'privacy-sorina',
-	title: 'Sorina Privacy Policy',
-	updated: 'June 4, 2026',
-	sections: [
-		{
-			id: 'overview',
-			heading: 'Overview',
-			body: '<p>This Privacy Policy applies to Sorina for iOS and Android, created by Lucky21Labs, LLC ("we," "us," or "our"). Sorina is a shared connection app for partners - it helps you stay in touch through prompts, check-ins, and shared rituals.</p><p>Because Sorina syncs content between partners, it does collect and store some data. We take that responsibility seriously. We encrypt where we can and delete what we don\'t need.</p>'
-		},
-		{
-			id: 'collect',
-			heading: 'Information we collect',
-			body: '<p>To provide the Sorina service, we collect and store the following:</p><ul><li><strong>Account information</strong> - your email address and a password (stored as a salted hash) used to create and authenticate your account.</li><li><strong>Partner pairing</strong> - an identifier that links your account to your partner\'s account so the app knows who to sync with.</li><li><strong>App content</strong> - prompts, check-in responses, journal entries, photos, and other shared rituals you and your partner create within the app.</li><li><strong>Basic usage data</strong> - anonymised interaction logs (feature used, timestamp, session duration) used to understand how the app is being used and where to improve. We do not use third-party analytics - these logs are stored on our infrastructure.</li></ul><p><strong>We do not collect:</strong> location data, contacts, advertising identifiers, health data, or any information from your device beyond what you actively provide through the app.</p>'
-		},
-		{
-			id: 'how-used',
-			heading: 'How we use your information',
-			body: '<p>We use the data we collect exclusively to provide and improve the Sorina service:</p><ul><li>To authenticate your account and keep it secure</li><li>To sync content between you and your partner</li><li>To send you essential service communications (e.g., password reset emails)</li><li>To understand how the app is used so we can make it better</li></ul><p><strong>We do not</strong> sell your data, share it with advertisers, or use it to train machine learning models. The content you share with your partner stays between you and your partner, and us only to the extent necessary to transmit and store it.</p>'
-		},
-		{
-			id: 'sharing',
-			heading: 'Data sharing & disclosure',
-			body: '<p><strong>What is shared with your partner.</strong> By design, the content you create in Sorina - check-in responses, photos, journal entries - is shared with your connected partner. This is the core purpose of the app. If you do not want something shared, do not enter it in Sorina.</p><p><strong>What is shared with third parties.</strong> We do not share personal data with third parties except in the following limited circumstances:</p><ul><li><strong>Service infrastructure</strong> - We use cloud hosting and database services to operate Sorina (detailed below). These providers process data solely on our behalf under contractual data-processing terms.</li><li><strong>Legal obligation</strong> - If required by law, court order, or valid legal process, we may disclose information to the extent required.</li><li><strong>With your consent</strong> - If you explicitly authorize a disclosure.</li></ul>'
-		},
-		{
-			id: 'infrastructure',
-			heading: 'Service infrastructure',
-			body: '<p>Sorina uses third-party cloud infrastructure to operate. Our service provider processes data on our behalf under standard data-processing agreements, with data stored in the United States.</p><p>Additionally, app distribution and any in-app purchases are handled by the Apple App Store and Google Play Store. See <a href="https://www.apple.com/legal/privacy/">Apple Privacy</a> and <a href="https://policies.google.com/privacy">Google Privacy</a>.</p>'
-		},
-		{
-			id: 'retention',
-			heading: 'Data retention & deletion',
-			body: '<p>Your data is retained as long as your account is active. You can request account deletion at any time:</p><ul><li><strong>In the app</strong> - Use the account deletion option in Settings (available at launch).</li><li><strong>By email</strong> - Send a deletion request to <a href="mailto:privacy@lucky21labs.com">privacy@lucky21labs.com</a> from the email address associated with your account.</li></ul><p>When you delete your account, we delete or anonymise all associated data within 30 days. Shared content (prompts, responses, photos) visible to your partner will also be removed from their view.</p><p>Usage analytics logs are retained in an anonymised, aggregated form after account deletion for product-improvement purposes only. These cannot be linked back to you.</p>'
-		},
-		{
-			id: 'security',
-			heading: 'Security',
-			body: '<p>We take reasonable and appropriate measures to protect your data:</p><ul><li>Data is encrypted in transit using TLS 1.2+</li><li>Data at rest is encrypted using the provider\'s storage encryption</li><li>Passwords are stored as salted hashes (bcrypt)</li><li>Access to production systems is limited to the application itself and, where absolutely necessary, to a small number of named individuals</li><li>We follow industry-standard practices for access control, logging, and incident response</li></ul><p>No system is perfectly secure. If a data breach occurs that affects your personal information, we will notify you without undue delay.</p>'
-		},
-		{
-			id: 'rights',
-			heading: 'Your rights',
-			body: '<p>Depending on your jurisdiction, you may have the right to:</p><ul><li><strong>Access</strong> - request a copy of the data we hold about you</li><li><strong>Correct</strong> - update inaccurate information</li><li><strong>Delete</strong> - request deletion of your data (see Retention & Deletion above)</li><li><strong>Port</strong> - request a machine-readable export of your data</li><li><strong>Withdraw consent</strong> - where processing is based on consent, withdraw it at any time</li></ul><p>To exercise any of these rights, contact <a href="mailto:privacy@lucky21labs.com">privacy@lucky21labs.com</a>. We will respond within 30 days.</p><p>If you are in the European Economic Area (EEA), the United Kingdom, or California, additional rights may apply as described in the applicable sections below.</p>'
-		},
-		{
-			id: 'eea',
-			heading: 'EEA & UK users',
-			body: '<p>If you are located in the EEA or UK:</p><ul><li><strong>Lawful basis</strong> - We process your data under the lawful bases of contract performance (to provide the service), legitimate interest (to improve the product), and consent (where required).</li><li><strong>Data transfers</strong> - Your data is processed in the United States. We rely on Standard Contractual Clauses as the transfer mechanism.</li><li><strong>Supervisory authority</strong> - You have the right to lodge a complaint with your local data protection authority.</li><li><strong>Data Protection Officer</strong> - We do not have a dedicated DPO at this stage due to the scale of our operations. For all privacy matters, contact <a href="mailto:privacy@lucky21labs.com">privacy@lucky21labs.com</a>.</li></ul>'
-		},
-		{
-			id: 'ccpa',
-			heading: 'California users',
-			body: '<p>If you are a California resident, the California Consumer Privacy Act (CCPA) grants you additional rights regarding your personal information:</p><ul><li><strong>Right to know</strong> - request details about the personal information we collect, use, and share</li><li><strong>Right to delete</strong> - request deletion of your personal information (see Retention & Deletion)</li><li><strong>Right to opt out</strong> - we do not sell personal information, so no opt-out is necessary</li><li><strong>Non-discrimination</strong> - we will not discriminate against you for exercising your CCPA rights</li></ul><p>We have collected and disclosed the following categories of personal information in the preceding 12 months: identifiers (email address), and application content you provide. We do not sell personal information, nor do we share it for cross-context behavioral advertising.</p>'
-		},
-		{
-			id: 'contact',
-			heading: 'Contact',
-			body: '<p>Privacy enquiries, data requests, and concerns: <strong><a href="mailto:privacy@lucky21labs.com">privacy@lucky21labs.com</a></strong></p><p>Lucky21Labs, LLC<br>Travis County, Texas, United States</p>'
-		}
-	]
-};
-
 export const legalDocs: Record<string, LegalDoc> = {
 	privacy: privacyPolicy,
 	terms: termsOfUse,
-	'privacy-togu': toguPrivacyPolicy,
-	'privacy-sorina': sorinaPrivacyPolicy
+	'privacy-togu': toguPrivacyPolicy
 };
 
 export function getLegalDoc(kind: string): LegalDoc | undefined {

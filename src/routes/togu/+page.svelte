@@ -65,7 +65,7 @@
 		<ValueGrid values={toguValues} />
 		<p class="muted" use:reveal style="margin-top:22px; font-size:14px; max-width:60ch">
 			The Togu promise applies to the Togu line specifically. Other Lucky21Labs
-			products - like Sorina - may use different models that suit what they do.
+			products may use different models that suit what they do.
 		</p>
 	</div>
 </div>

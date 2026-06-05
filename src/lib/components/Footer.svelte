@@ -14,7 +14,6 @@
 					<li><a href="/togu/">Togu line</a></li>
 					<li><a href="/togu/image-resizer/">Image Resizer</a></li>
 					<li><a href="/togu/media-watermarker/">Media Watermarker</a></li>
-					<li><a href="/sorina/">Sorina</a></li>
 				</ul>
 			</div>
 			<div class="footer__col">
@@ -29,7 +28,6 @@
 				<h4>Legal</h4>
 				<ul>
 					<li><a href="/legal/privacy/">Togu Privacy Policy</a></li>
-					<li><a href="/legal/privacy/sorina/">Sorina Privacy</a></li>
 					<li><a href="/legal/terms/">Terms of Use</a></li>
 				</ul>
 			</div>

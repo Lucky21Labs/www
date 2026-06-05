@@ -35,27 +35,18 @@ let route = $derived(String($page.url.pathname));
                     class="nav__link"
                     class:is-active={route.startsWith("/togu")}
                     href="/togu/"
-                    onclick={closeMenu}>Togu</a
-                    >
-                    <a
-                        class="nav__link"
-                        class:is-active={route === "/sorina" || route === "/sorina/"}
-                        href="/sorina/"
-                        onclick={closeMenu}>Sorina</a>
+                    onclick={closeMenu}>Togu</a>
                     <a class="nav__link" href="/#studio" onclick={closeMenu}>Studio</a>
                     <a
                         class="nav__link"
                         class:is-active={route === "/contact" || route === "/contact/"}
                         href="/contact/"
-                        onclick={closeMenu}>Contact</a
-                        >
+                        onclick={closeMenu}>Contact</a>
                         <a
                             class="btn btn-primary nav__cta"
                             href="/#product-showcase"
-                            onclick={closeMenu}
-                            >
-                            See the apps <span class="arr">→</span></a
-                            >
+                            onclick={closeMenu}>
+                            See the apps <span class="arr">→</span></a>
                             </nav>
                             </div>
                             </header>
