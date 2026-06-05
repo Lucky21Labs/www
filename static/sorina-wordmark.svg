@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 300" width="800" height="300">
+  <defs>
+    <style>
+      .bg { fill: #efe9e1; }
+      .bar { fill: #c48a7a; }
+      .wm-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 96px;
+        font-weight: 300;
+        fill: #8a6f63;
+        letter-spacing: -0.03em;
+      }
+      .tl-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 400;
+        fill: #9a7f73;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="800" height="300" rx="16" />
+  <rect class="bar" x="320" y="48" width="160" height="3" rx="1.5" />
+  <text class="wm-text" x="400" y="162" text-anchor="middle" dominant-baseline="central">sorina</text>
+  <text class="tl-text" x="400" y="225" text-anchor="middle">a relationship journal</text>
+</svg>
