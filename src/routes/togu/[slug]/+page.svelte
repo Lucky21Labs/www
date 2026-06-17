@@ -35,9 +35,16 @@
 					<p class="lede" use:reveal>{app.tagline}</p>
 					<div use:reveal>
 						{#if app.status === 'live'}
-							<a class="btn btn-primary" href={app.cta.href}>
-								{app.cta.label} <span class="arr">→</span>
-							</a>
+							{#if app.iosLink != undefined && app.iosLink != null}
+								<a class="app-store-image-link" href={app.iosLink} title="Download on the App Store">
+									<img class="app-store" src="/app_store_badge.svg" title="Download on the App Store" alt="Download on the App Store" />
+								</a>
+							{:else}
+								{app.iosLink}
+								<a class="btn btn-primary" href={app.cta.href}>
+									{app.cta.label} <span class="arr">→</span>
+								</a>
+							{/if}
 						{:else}
 							<span class="arr">Coming soon</span>	
 						{/if}

@@ -58,6 +58,16 @@ ul { list-style: none; padding: 0; }
 	--shadow-card: 0 1px 2px rgba(15, 23, 34, .04), 0 18px 48px -28px rgba(15, 23, 34, .22);
 }
 
+a.app-store-image-link {
+	min-width: 100%;
+}
+
+img.app-store {
+	min-width:40px;
+	max-width:30%;
+	width: 30%;
+}
+
 /* ---------- Utility classes ---------- */
 .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gut); }
 .section { padding-block: clamp(64px, 9vw, 132px); }

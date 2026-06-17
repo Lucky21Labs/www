@@ -31,7 +31,14 @@
 
 	<h3 class="display h-sm">{name}</h3>
 	<p class="muted" style="margin-top:10px; max-width:44ch">{tagline}</p>
-	<div class="btn-quiet" style="margin-top:18px; color:var(--accent)">
-		{status === 'live' ? 'View app' : status === 'testing' ? 'Preview' : 'Learn more'} →
+
+	<div class="app-card-footer">
+		<div class="btn-quiet" style="margin-top:18px; color:var(--accent)">
+			{status === 'live' 
+				? 'View app' 
+				: status === 'testing' 
+					? 'Preview' 
+					: 'Learn more'} →
+		</div>
 	</div>
 </a>

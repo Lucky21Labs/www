@@ -63,7 +63,7 @@
 				slug="togu"
 				name="The Togu line"
 				status={apps[0].status}
-				statusLabel="iOS · 4 apps · 1 live"
+				statusLabel="iOS · {apps.filter(a => a.group === 'togu').length} apps · {apps.filter(a => a.status === 'live').length} live"
 				imageUrl="/togu-text-mark.svg"
 				tagline="A family of focused, privacy-first iOS tools for refining your media. Sharpen, resize, watermark - on-device, no accounts, no subscriptions."
 				href="/togu"

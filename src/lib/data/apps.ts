@@ -23,6 +23,8 @@ export interface App {
 	feats: AppFeature[];
 	appImage?: string;
 	bgColor?: string;
+	group?: string;
+	iosLink?: string;
 }
 
 export const apps: App[] = [
@@ -34,7 +36,9 @@ export const apps: App[] = [
 		imageUrl: '/togu-image-resizer.svg',
 		appImage: '/togu-image-resizer-app.png',
 		platform: 'iOS',
+		group: 'togu',
 		bgColor: 'var(--brand-dark)',
+		iosLink: 'https://apps.apple.com/app/id6761208179',
 		tagline:
 			'Resize, crop, and convert images to exactly the dimensions you need - instantly, and entirely on your device.',
 		cta: { label: 'Download on the App Store', href: 'https://apps.apple.com/app/id6761208179' },
@@ -48,15 +52,17 @@ export const apps: App[] = [
 	{
 		slug: 'media-watermarker',
 		name: 'Togu Media Watermarker',
-		status: 'testing',
-		statusLabel: 'In final testing',
+		status: 'live',
+		statusLabel: 'Live on the App Store',
 		platform: 'iOS',
+		group: 'togu',
 		imageUrl: '/togu-watermarker.svg',
 		appImage: '/togu-watermarker-app.png',
 		bgColor: 'var(--brand-dark)',
+		iosLink: 'https://apps.apple.com/app/id6762300208',
 		tagline:
 			'Stamp photos and videos with text or logo watermarks - protect your work without surrendering it to the cloud.',
-		cta: { label: 'Join the TestFlight', href: '#' },
+		cta: { label: 'Download on the app store', href: 'https://apps.apple.com/app/id6762300208' },
 		feats: [
 			{ icon: '©', heading: 'Text & logo marks', text: 'Add custom text or drop in your own logo, with full control over size and opacity.' },
 			{ icon: '▦', heading: 'Tile or place', text: 'Repeat a watermark across the frame or position a single mark exactly where you want it.' },
@@ -65,29 +71,12 @@ export const apps: App[] = [
 		]
 	},
 	{
-		slug: 'canvas',
-		name: 'Togu Canvas',
-		status: 'planned',
-		statusLabel: 'In planning',
-		platform: 'iOS',
-		imageUrl: '/togu-canvas.svg',
-		bgColor: 'var(--brand-dark)',
-		tagline:
-			'An artful photo editor powered by on-device AI. Reimagine your images locally - no upload, no subscription, no compromise.',
-		cta: { label: 'Get notified', href: '#' },
-		feats: [
-			{ icon: '✦', heading: 'On-device AI', text: 'Local inference means your photos never leave your phone - even the smart features.' },
-			{ icon: '🖌', heading: 'Artful by design', text: 'Tasteful, expressive edits that feel made by a person, not a slot machine of filters.' },
-			{ icon: '⚡', heading: 'Fast & offline', text: 'No round-trips to a server. Edits happen instantly, anywhere.' },
-			{ icon: '⛁', heading: 'Private as ever', text: 'The whole Togu promise applies: no tracking, no cloud, pay once.' }
-		]
-	},
-	{
 		slug: 'face-edit',
 		name: 'Togu Face Edit',
 		status: 'planned',
 		statusLabel: 'In planning',
 		platform: 'iOS',
+		group: 'togu',
 		imageUrl: '/togu-face-edit.svg',
 		bgColor: 'var(--brand-dark)',
 		tagline:
